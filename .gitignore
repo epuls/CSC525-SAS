@@ -1,0 +1,41 @@
+# Local environments and dependencies
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/dinov3/
+
+# Experiment inputs, caches and outputs
+/datasets/
+/weights/
+/features/
+/checkpoints/
+/splits/
+/pruning/
+/runs/
+/results/
+*.pt
+*.pth
+*.ckpt
+*.log
+*.lst
+
+# Archived runs and course deliverables
+/archive/
+/powerpoints/
+/writeup/
+/appendix.sas
+*.pdf
+*.pptx
+*.tex
+*.aux
+*.bbl
+*.blg
+*.synctex.gz
+
+# Local editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
